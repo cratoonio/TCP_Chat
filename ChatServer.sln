@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatServer", "ChatServer\ChatServer.csproj", "{2DB0BA57-1BE9-4491-BB9F-572E3BB0D95F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatClient", "ChatClient\ChatClient.csproj", "{19F652CA-1740-47B8-8057-06327AB3BAAB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2DB0BA57-1BE9-4491-BB9F-572E3BB0D95F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DB0BA57-1BE9-4491-BB9F-572E3BB0D95F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DB0BA57-1BE9-4491-BB9F-572E3BB0D95F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DB0BA57-1BE9-4491-BB9F-572E3BB0D95F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19F652CA-1740-47B8-8057-06327AB3BAAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19F652CA-1740-47B8-8057-06327AB3BAAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19F652CA-1740-47B8-8057-06327AB3BAAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19F652CA-1740-47B8-8057-06327AB3BAAB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79C073DB-E203-41BF-AE2A-07761956ADB1}
+	EndGlobalSection
+EndGlobal

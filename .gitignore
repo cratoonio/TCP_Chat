@@ -1,0 +1,88 @@
+# ----------------------------
+# .NET / Visual Studio / VSCode
+# ----------------------------
+
+## Build Folders
+bin/
+obj/
+out/
+TestResults/
+*.vspscc
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio
+.vs/
+*.vcxproj.user
+*.rsuser
+
+## JetBrains Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## Logs / Debug
+*.log
+*.tlog
+*.trace
+*.dmp
+
+# ----------------------------
+# OS-Specific
+# ----------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# ----------------------------
+# Package Managers
+# ----------------------------
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+project.lock.json
+artifacts/
+
+# ----------------------------
+# Other
+# ----------------------------
+# Backup / Temp
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# Environment / Config (optional)
+appsettings.Development.json
+secrets.json
+
+# ----------------------------
+# Generated files
+# ----------------------------
+# Auto-generated build results
+*.exe
+*.dll
+*.pdb
+
+# ----------------------------
+# Git
+# ----------------------------
+# Ignore ZIP or packaged submission files
+*.zip
