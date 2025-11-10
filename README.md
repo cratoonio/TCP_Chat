@@ -1,4 +1,4 @@
-# Bagira TCP Chat Assignment – Sergey Kraivoy
+# TCP Chat Assignment – Sergey Kraivoy
 
 This solution implements the required 2-console-app TCP chat system:
 
